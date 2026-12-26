@@ -17,7 +17,7 @@ import io.github.yabbas.tp6s.protocol.Protocol;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Lists paired printers and what they can do. */
+/** Lists the usable printers and what they can do. */
 final class DiscoverySession extends PrinterDiscoverySession {
     private static final String SETUP_ID = "setup";
     private static final int[] ROLL_LENGTHS_MM = {60, 80, 100, 150, 200, 300, 500};
@@ -33,7 +33,7 @@ final class DiscoverySession extends PrinterDiscoverySession {
         List<PrinterInfo> found = new ArrayList<>();
         for (BluetoothDevice d : Printers.available(service)) {
             PrinterId id = service.generatePrinterId(d.getAddress());
-            found.add(new PrinterInfo.Builder(id, Printers.label(d), PrinterInfo.STATUS_IDLE)
+            found.add(new PrinterInfo.Builder(id, Printers.label(service, d), PrinterInfo.STATUS_IDLE)
                     .setIconResourceId(R.drawable.ic_launcher)
                     .setCapabilities(capabilities(id))
                     .build());

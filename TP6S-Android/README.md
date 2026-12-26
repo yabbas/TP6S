@@ -10,10 +10,13 @@ Any app ──► Android print dialog ──► this print service (PDF, render
 
 ## Install
 
-1. Pair the TP6-S in **Settings → Bluetooth** (it shows up as `TP6-S`).
-2. Install `TP6S-Printer-<version>.apk` from [Releases](../../../releases). Android asks you to allow installs from
+1. Install `TP6S-Printer-<version>.apk` from [Releases](../../../releases). Android asks you to allow installs from
    your browser or file manager.
-3. Open **TP6-S Printer**, tap **Allow Bluetooth access**, then **Print test page**.
+2. Switch the printer on, open **TP6-S Printer** and tap **Find printer**. Allow Bluetooth access when asked.
+3. Tap **Print test page**.
+
+Don't pair the printer in Android's Bluetooth settings: it isn't needed, and pairing can stall. If a half-finished
+entry for it is there, choose *Forget*.
 
 Then choose **Print** in any app and pick **TP6-S**. If it isn't listed, tap **Print service settings** in the app and
 check that *TP6-S Printer* is on.

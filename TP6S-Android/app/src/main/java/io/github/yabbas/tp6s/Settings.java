@@ -17,7 +17,11 @@ public final class Settings {
 
     /** Bluetooth address of the chosen printer, or null to use any paired TP6-S. */
     public String address() { return prefs.getString("address", null); }
-    public void setAddress(String address) { prefs.edit().putString("address", address).apply(); }
+    /** Its name when it was chosen; Android does not remember the names of unpaired devices. */
+    public String name() { return prefs.getString("name", null); }
+    public void setPrinter(String address, String name) {
+        prefs.edit().putString("address", address).putString("name", name).apply();
+    }
 
     public int densityIndex() { return prefs.getInt("density", 1); }
     public void setDensityIndex(int i) { prefs.edit().putInt("density", i).apply(); }

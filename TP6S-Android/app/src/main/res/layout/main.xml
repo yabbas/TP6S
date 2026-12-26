@@ -7,7 +7,7 @@
         <TextView style="@style/Heading" android:text="@string/app_name" android:textSize="26sp" />
         <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
             android:layout_marginTop="8dp" android:text="@string/intro" android:textSize="16sp" />
-        <Button android:id="@+id/permission" style="@style/Action" android:text="@string/allow_bluetooth" />
+        <Button android:id="@+id/find" style="@style/Action" android:text="@string/find" />
 
         <TextView style="@style/Heading" android:labelFor="@+id/printer" android:text="@string/printer" />
         <Spinner android:id="@+id/printer" style="@style/Field" />

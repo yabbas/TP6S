@@ -2,13 +2,18 @@
     <color name="icon_background">#1F6F78</color>
     <string name="app_name">TP6-S Printer</string>
     <string name="service_name">TP6-S Printer</string>
-    <string name="intro">Pair the TP6-S in Bluetooth settings, then choose Print in any app and pick the printer.</string>
+    <string name="intro">Switch the TP6-S on and tap Find printer. No pairing is needed. Then choose Print in any app and pick the printer.</string>
     <string name="printer">Printer</string>
-    <string name="printer_auto">Automatic (paired TP6-S)</string>
+    <string name="printer_auto">Automatic (a paired TP6-S)</string>
     <string name="density">Print density</string>
     <string name="dithering">Image handling</string>
     <string name="trim">Trim blank paper at the end of each page</string>
-    <string name="allow_bluetooth">Allow Bluetooth access</string>
+    <string name="find">Find printer</string>
+    <string name="scanning">Looking for the TP6-S…</string>
+    <string name="found">Found %1$s. Tap Print test page to try it.</string>
+    <string name="not_found">No TP6-S found. Check that it is on, nearby and not connected to another phone or PC. If it has another name, pick it from the Printer list.</string>
+    <string name="scan_failed">The scan could not start. Check that Bluetooth is on. On Android 11 and older, location must be on too.</string>
+    <string name="bluetooth_off">Bluetooth is off. Switch it on and try again.</string>
     <string name="pair">Bluetooth settings</string>
     <string name="print_settings">Print service settings</string>
     <string name="check_status">Check printer</string>
@@ -17,9 +22,9 @@
     <string name="working">Contacting the printer…</string>
     <string name="done">Printed</string>
     <string name="cancelled">Cancelled</string>
-    <string name="need_permission">Bluetooth access is needed to reach the printer.</string>
+    <string name="need_permission">Bluetooth access is needed. Tap Find printer to allow it.</string>
     <string name="no_status">Connected, but the printer sent no status</string>
-    <string name="not_paired">No paired TP6-S found. Check that Bluetooth is on and the printer is paired.</string>
+    <string name="not_paired">No printer chosen yet. Tap Find printer.</string>
     <string name="setup_needed">Not set up: open the TP6-S Printer app</string>
     <string-array name="density_labels">
         <item>Light</item>
