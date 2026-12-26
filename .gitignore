@@ -1,0 +1,23 @@
+# Third-party app used as a reference: not ours to redistribute
+*.apk
+*.so
+
+# Source of docs/PROTOCOL.md (contains a personal device address)
+*.docx
+
+# Build output (installers and APKs are attached to releases)
+bin/
+obj/
+dist/
+payload/
+build/
+.gradle/
+.idea/
+*.iml
+local.properties
+__pycache__/
+
+# Signing
+*.jks
+*.keystore
+*signing.properties

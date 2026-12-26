@@ -1,0 +1,34 @@
+<resources>
+    <color name="icon_background">#1F6F78</color>
+    <string name="app_name">TP6-S Printer</string>
+    <string name="service_name">TP6-S Printer</string>
+    <string name="intro">Pair the TP6-S in Bluetooth settings, then choose Print in any app and pick the printer.</string>
+    <string name="printer">Printer</string>
+    <string name="printer_auto">Automatic (paired TP6-S)</string>
+    <string name="density">Print density</string>
+    <string name="dithering">Image handling</string>
+    <string name="trim">Trim blank paper at the end of each page</string>
+    <string name="allow_bluetooth">Allow Bluetooth access</string>
+    <string name="pair">Bluetooth settings</string>
+    <string name="print_settings">Print service settings</string>
+    <string name="check_status">Check printer</string>
+    <string name="test_page">Print test page</string>
+    <string name="cancel">Cancel</string>
+    <string name="working">Contacting the printer…</string>
+    <string name="done">Printed</string>
+    <string name="cancelled">Cancelled</string>
+    <string name="need_permission">Bluetooth access is needed to reach the printer.</string>
+    <string name="no_status">Connected, but the printer sent no status</string>
+    <string name="not_paired">No paired TP6-S found. Check that Bluetooth is on and the printer is paired.</string>
+    <string name="setup_needed">Not set up: open the TP6-S Printer app</string>
+    <string-array name="density_labels">
+        <item>Light</item>
+        <item>Normal</item>
+        <item>Dark</item>
+    </string-array>
+    <string-array name="dither_labels">
+        <item>Auto (crisp text, halftoned photos)</item>
+        <item>Threshold (text and barcodes)</item>
+        <item>Dither (photos)</item>
+    </string-array>
+</resources>

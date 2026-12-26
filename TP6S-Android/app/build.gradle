@@ -1,0 +1,50 @@
+plugins { id 'com.android.application' }
+
+// Release signing key, kept outside the repository. Without it, release builds use the debug key.
+def signingFile = new File(System.getProperty('user.home'), '.android/tp6s-signing.properties')
+def signing = new Properties()
+if (signingFile.exists()) signingFile.withInputStream { signing.load(it) }
+
+android {
+    namespace 'io.github.yabbas.tp6s'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'io.github.yabbas.tp6s'
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName '1.0.0'
+        testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
+    }
+    signingConfigs {
+        if (signingFile.exists()) {
+            release {
+                storeFile file(signing.getProperty('storeFile'))
+                storePassword signing.getProperty('storePassword')
+                keyAlias signing.getProperty('keyAlias')
+                keyPassword signing.getProperty('storePassword')
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingFile.exists() ? signingConfigs.release : signingConfigs.debug
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    testOptions.unitTests.all {
+        // Reference output of the official app's encoder, shared with the Windows driver
+        systemProperty 'tp6s.vectors', rootProject.file('../TP6S-Driver/tests/vectors').absolutePath
+    }
+}
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.2.1'
+    androidTestImplementation 'androidx.test:runner:1.6.2'
+}

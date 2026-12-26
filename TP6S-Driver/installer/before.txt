@@ -1,0 +1,19 @@
+This installs a Windows printer called "TP6-S" for the TP6-S Bluetooth thermal printer.
+
+Before you continue:
+
+  1. Turn the TP6-S on.
+  2. Pair it in Settings > Bluetooth & devices > Add device > Bluetooth.
+     It appears as "TP6-S". (You can also pair it after installing.)
+
+What gets installed:
+
+  - The TP6-S print service, in the program folder you choose next.
+    It starts hidden whenever someone signs in, listens only on this
+    PC (127.0.0.1, port 8631) and talks to the printer over Bluetooth.
+  - A printer named "TP6-S" that uses Windows' built-in IPP class
+    driver. No third-party driver files are added to Windows.
+
+Paper sizes 57 x 40 to 57 x 500 mm are offered in every print dialog.
+Settings (density, dithering, a fixed Bluetooth address or COM port)
+live in %LOCALAPPDATA%\TP6S\config.json; the log is next to it.

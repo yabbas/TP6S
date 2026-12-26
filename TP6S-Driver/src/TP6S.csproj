@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>tp6s</AssemblyName>
+    <RootNamespace>TP6S</RootNamespace>
+    <Version>1.0.0</Version>
+    <Product>TP6-S Printer Bridge</Product>
+    <Description>Windows printing bridge for the TP6-S Bluetooth thermal printer</Description>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <RollForward>LatestMajor</RollForward>
+  </PropertyGroup>
+
+</Project>

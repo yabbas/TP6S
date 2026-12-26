@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+        <TextView style="@style/Heading" android:text="@string/app_name" android:textSize="26sp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:text="@string/intro" android:textSize="16sp" />
+        <Button android:id="@+id/permission" style="@style/Action" android:text="@string/allow_bluetooth" />
+
+        <TextView style="@style/Heading" android:labelFor="@+id/printer" android:text="@string/printer" />
+        <Spinner android:id="@+id/printer" style="@style/Field" />
+        <TextView style="@style/Heading" android:labelFor="@+id/density" android:text="@string/density" />
+        <Spinner android:id="@+id/density" style="@style/Field" android:entries="@array/density_labels" />
+        <TextView style="@style/Heading" android:labelFor="@+id/dithering" android:text="@string/dithering" />
+        <Spinner android:id="@+id/dithering" style="@style/Field" android:entries="@array/dither_labels" />
+        <Switch android:id="@+id/trim" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:minHeight="48dp" android:text="@string/trim" android:textSize="16sp" />
+
+        <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:accessibilityLiveRegion="polite" android:textSize="16sp" />
+        <Button android:id="@+id/check" style="@style/Action" android:text="@string/check_status" />
+        <Button android:id="@+id/test" style="@style/Action" android:text="@string/test_page" />
+        <Button android:id="@+id/cancel" style="@style/Action" android:text="@string/cancel" android:visibility="gone" />
+        <Button android:id="@+id/pair" style="@style/Action" android:text="@string/pair" />
+        <Button android:id="@+id/printSettings" style="@style/Action" android:text="@string/print_settings" />
+    </LinearLayout>
+</ScrollView>
